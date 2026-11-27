@@ -208,6 +208,13 @@ The last build ran from the admin. See SEO URL plugins; the next storefront rebu
 
 Source, issues and releases are on GitHub (https://github.com/dbltoe/Automatic_LLMs_Txt_Generator). Questions and problem reports go to the Zen Cart forum support thread (https://www.zen-cart.com/threads/207327#post-1347041), which is also linked from the plugin's Plugin Manager panel.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 1.0.4 replaces the old HTML readme with this guide, opened from the ReadMe button in Plugin Manager.
