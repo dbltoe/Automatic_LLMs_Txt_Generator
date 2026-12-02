@@ -107,7 +107,7 @@ return [
         . 'a real file at the store root, rebuilt automatically when the catalog changes, on a '
         . 'schedule, or only when you ask.'
         . $llmstxtLinks,
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // The Zen Cart Plugins Library's Plugin ID for this plugin: 2455, assigned
     // when the Library renumbered it on 2026-10-06. NOT the number in the
     // download URL (7800 there is a release id), and not 2257, the ID used
