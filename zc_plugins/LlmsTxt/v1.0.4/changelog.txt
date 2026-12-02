@@ -3,7 +3,7 @@ Automatic LLMs.txt Generator -- changelog
 
 v1.0.4
 ------
-Released 2026-11-11.
+Released 2026-12-02.
 - readme.html is replaced by README.md. The ReadMe button in Plugin Manager
   opens it inside the admin, for superusers only, in its own window; it is no
   longer a public file under zc_plugins/.
@@ -11,6 +11,8 @@ Released 2026-11-11.
 - Upgrading: put the v1.0.4 folder beside the old one, click Upgrade in
   Admin > Modules > Plugin Manager, then remove the old folder. Your
   settings are kept.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 v1.0.3
 ------

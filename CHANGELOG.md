@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
-## [1.0.4] — 2026-11-11
+## [1.0.4] — 2026-12-02
 
 Nothing changes in the llms.txt file or in the settings.
 
@@ -19,6 +19,8 @@ Nothing changes in the llms.txt file or in the settings.
 - Put the `v1.0.4` folder beside the old one, click **Upgrade** in
   Admin > Modules > Plugin Manager, then remove the old folder. Your settings
   are kept.
+- The guide has a Donations section.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 ## [1.0.3] — 2026-10-27
 
