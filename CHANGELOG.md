@@ -3,6 +3,16 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- **EZ-Pages with an internal link get a working address.** An EZ-Page whose
+  internal link is set (for example `index.php?main_page=index&cPath=20`) was
+  listed as `index.php?main_page=index.php?main_page=index&cPath=20`. The path
+  is now added to the store address as written, the way Zen Cart's own EZ-Page
+  bars build it.
+
 ## [1.0.4] — 2026-12-02
 
 Nothing changes in the llms.txt file or in the settings.
