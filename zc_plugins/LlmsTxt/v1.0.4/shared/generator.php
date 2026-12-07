@@ -285,6 +285,35 @@ function llmstxt_link($page, $params = '')
     return $url;
 }
 
+/**
+ * A storefront URL for an EZ-Page's internal link (its alt_url field).
+ *
+ * Zen Cart stores that field as a path relative to the catalog, such as
+ * "index.php?main_page=index&cPath=20", or as a full http(s) address, and its
+ * EZ-Page bars build the link with zen_href_link($alt_url, '', ..., true,
+ * true, true): the last true is $static, which appends the path as given
+ * instead of treating it as a main_page name. Do the same here, so the path
+ * is not wrapped in a second "index.php?main_page=".
+ *
+ * @param string $path  the alt_url value
+ * @return string
+ */
+function llmstxt_static_link($path)
+{
+    $path = trim((string)$path);
+    if (strncasecmp($path, 'http://', 7) === 0 || strncasecmp($path, 'https://', 8) === 0) {
+        return $path;
+    }
+    $path = ltrim($path, '/');
+
+    $inAdmin = (defined('IS_ADMIN_FLAG') && IS_ADMIN_FLAG === true);
+    if (!$inAdmin && function_exists('zen_href_link')) {
+        return html_entity_decode((string)zen_href_link($path, '', 'NONSSL', false, true, true), ENT_QUOTES, 'UTF-8');
+    }
+
+    return llmstxt_catalog_base() . $path;
+}
+
 /* ------------------------------------------------------------------ *
  * Text helpers
  * ------------------------------------------------------------------ */
@@ -734,7 +763,7 @@ function llmstxt_read_ezpages($db, $languageId)
             if ($external !== '') {
                 $url = $external;
             } elseif ($alt !== '') {
-                $url = llmstxt_link($alt);
+                $url = llmstxt_static_link($alt);
             } else {
                 $params = 'id=' . $id;
                 if ((int)$r->fields['toc_chapter'] > 0) {
