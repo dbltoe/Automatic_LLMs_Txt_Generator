@@ -118,7 +118,7 @@ return [
     // v1.5.8/v2.0/v2.1 never refresh zc_contrib_id on an existing row, so
     // this must be right in every release.
     'pluginId' => 2455,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $llmstxtGithubUrl,
     'pluginGroups' => [],
