@@ -160,9 +160,13 @@ $configGroup = $db->Execute(
       WHERE configuration_group_title = 'Automatic LLMs.txt Generator'
       LIMIT 1"
 );
-$settingsUrl = $configGroup->EOF
+// Core's admin link function returns "&amp;" between parameters already,
+// and the address is escaped where it is printed. Without the replace it
+// would be escaped twice and the button would open Configuration without
+// this plugin's settings.
+$settingsUrl = str_replace('&amp;', '&', $configGroup->EOF
     ? zen_href_link(FILENAME_CONFIGURATION, '', 'SSL')
-    : zen_href_link(FILENAME_CONFIGURATION, 'gID=' . (int)$configGroup->fields['configuration_group_id'], 'SSL');
+    : zen_href_link(FILENAME_CONFIGURATION, 'gID=' . (int)$configGroup->fields['configuration_group_id'], 'SSL'));
 
 $outputLabels = [
     'file' => LLMSTXT_ADMIN_OUTPUT_FILE,

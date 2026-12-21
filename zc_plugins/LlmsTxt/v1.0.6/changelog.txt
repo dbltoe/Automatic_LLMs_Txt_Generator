@@ -1,6 +1,17 @@
 Automatic LLMs.txt Generator -- changelog
 ===============================
 
+v1.0.6
+------
+Released 2026-12-21.
+- The Settings button on the Tools page opens this plugin's settings again.
+  Its address was escaped twice, so it opened the Configuration page without
+  them.
+- Tested on Zen Cart 1.5.8, 2.0.1, 2.0.2, 2.1.0, 2.1.1, 2.2.2, 2.2.3, 2.3 and 3.0.0.
+- Upgrading: put the v1.0.6 folder beside the old one, click Upgrade in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your
+  settings are kept.
+
 v1.0.5
 ------
 Released 2026-12-20.

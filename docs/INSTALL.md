@@ -16,7 +16,7 @@ zc_plugins/LlmsTxt/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/LlmsTxt/v1.0.5/
+<your store root>/zc_plugins/LlmsTxt/v1.0.6/
 ```
 
 That directory should contain `manifest.php`, `README.md`, `changelog.txt`,
