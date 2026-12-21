@@ -3,6 +3,16 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.5] — 2026-12-20
+
+Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions. No other changes.
+
+### Upgrading
+
+- Put the `v1.0.5` folder beside the old one, click **Upgrade** in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your settings
+  are kept.
+
 ## [1.0.4] — 2026-12-02
 
 Nothing changes in the llms.txt file or in the settings.
@@ -111,6 +121,7 @@ First release.
   snippet.
 - One codebase for Zen Cart v1.5.8 through v3.0.0 on PHP 7.4 through 8.5.
 
+[1.0.5]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.5
 [1.0.4]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.3
 [1.0.2]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.2

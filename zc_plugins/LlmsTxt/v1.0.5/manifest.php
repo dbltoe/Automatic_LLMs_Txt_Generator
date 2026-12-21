@@ -98,7 +98,7 @@ $llmstxtLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.4',
+    'pluginVersion' => 'v1.0.5',
     'pluginName' => 'Automatic LLMs.txt Generator',
     'pluginDescription' =>
         'Publishes an llms.txt file for your store, the Markdown guide that AI assistants '
@@ -118,7 +118,7 @@ return [
     // v1.5.8/v2.0/v2.1 never refresh zc_contrib_id on an existing row, so
     // this must be right in every release.
     'pluginId' => 2455,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $llmstxtGithubUrl,
     'pluginGroups' => [],

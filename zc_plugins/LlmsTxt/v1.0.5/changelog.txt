@@ -1,6 +1,15 @@
 Automatic LLMs.txt Generator -- changelog
 ===============================
 
+v1.0.5
+------
+Released 2026-12-20.
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- No other changes.
+- Upgrading: put the v1.0.5 folder beside the old one, click Upgrade in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your
+  settings are kept.
+
 v1.0.4
 ------
 Released 2026-12-02.
