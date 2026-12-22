@@ -3,6 +3,24 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.8] — 2026-12-22
+
+### Changed
+
+- The page that serves llms.txt and llms-full.txt
+  (`index.php?main_page=llms_txt`) now sets its choice between the two to
+  true or false in plain steps, instead of keeping the result of comparing
+  the request value. It serves the same files as before.
+  The Plugins Library's scan read the old line as request data reaching the
+  output and listed it.
+- Nothing changes in the llms.txt file or in the settings.
+
+### Upgrading
+
+- Put the `v1.0.8` folder beside the old one, click **Upgrade** in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your settings
+  are kept, and llms.txt is rebuilt during the upgrade.
+
 ## [1.0.7] — 2026-12-21
 
 ### Fixed
@@ -155,6 +173,7 @@ First release.
   snippet.
 - One codebase for Zen Cart v1.5.8 through v3.0.0 on PHP 7.4 through 8.5.
 
+[1.0.8]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.8
 [1.0.7]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.7
 [1.0.6]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.6
 [1.0.5]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.5

@@ -1,6 +1,20 @@
 Automatic LLMs.txt Generator -- changelog
 ===============================
 
+v1.0.8
+------
+Released 2026-12-22.
+- The page that serves llms.txt and llms-full.txt
+  (index.php?main_page=llms_txt) now sets its choice between the two to
+  true or false in plain steps, instead of keeping the result of comparing
+  the request value. It serves the same files as before.
+  The Plugins Library's scan read the old line as request data reaching the
+  output and listed it.
+- Nothing changes in the llms.txt file or in the settings.
+- Upgrading: put the v1.0.8 folder beside the old one, click Upgrade in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your
+  settings are kept, and llms.txt is rebuilt during the upgrade.
+
 v1.0.7
 ------
 Released 2026-12-21.

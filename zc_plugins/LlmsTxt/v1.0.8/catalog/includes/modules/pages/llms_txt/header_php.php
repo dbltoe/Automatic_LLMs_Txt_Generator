@@ -21,7 +21,10 @@ if (!defined('IS_ADMIN_FLAG')) {
 
 require_once dirname(__DIR__, 5) . '/shared/generator.php';
 
-$llmstxtFull = (isset($_GET['full']) && (string)$_GET['full'] === '1');
+$llmstxtFull = false;
+if (isset($_GET['full']) && (string)$_GET['full'] === '1') {
+    $llmstxtFull = true;
+}
 $llmstxtServed = llmstxt_serve($db, $llmstxtFull);
 
 if ((int)$llmstxtServed['status'] !== 200) {

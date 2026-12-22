@@ -98,7 +98,7 @@ $llmstxtLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.0.7',
+    'pluginVersion' => 'v1.0.8',
     'pluginName' => 'Automatic LLMs.txt Generator',
     'pluginDescription' =>
         'Publishes an llms.txt file for your store, the Markdown guide that AI assistants '
