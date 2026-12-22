@@ -1,6 +1,6 @@
 # Automatic LLMs.txt Generator
 
-Version 1.0.6 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.0.7 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Publish an llms.txt for your store: the short Markdown guide that AI assistants read to understand a website, built from your own catalog and kept current on its own.
 
@@ -54,7 +54,7 @@ Optionally it also produces `llms-full.txt`, the same sections with complete des
 
 ## Installing
 
-1. Upload the `zc_plugins/LlmsTxt/` directory so it lands at `<your store root>/zc_plugins/LlmsTxt/v1.0.6/`. Nothing goes anywhere else: no files in `admin/`, `includes/` or your template.
+1. Upload the `zc_plugins/LlmsTxt/` directory so it lands at `<your store root>/zc_plugins/LlmsTxt/v1.0.7/`. Nothing goes anywhere else: no files in `admin/`, `includes/` or your template.
 2. In your admin, go to **Modules → Plugin Manager**, select **Automatic LLMs.txt Generator** and press **Install**.
 
 The installer creates a configuration group under **Configuration → Automatic LLMs.txt Generator**, adds **Automatic LLMs.txt Generator** to the **Tools** menu, and writes a first `llms.txt` at the store root straight away if it can. If the root isn't writable it says so and the Tools page explains the alternative.

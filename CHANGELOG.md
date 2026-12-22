@@ -3,6 +3,24 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.7] — 2026-12-21
+
+### Fixed
+
+- Names written with HTML codes are listed as the characters they stand for.
+  A product named `Widget&trade;` was listed with the code showing; it's now
+  listed as Widget™. The same goes for category, brand and page names and
+  for the store name, and an HTML tag inside a name is dropped.
+- A product with no description is listed with its price alone
+  (`: $9.99`). It was listed with the price in parentheses after nothing
+  (`: ($9.99)`).
+
+### Upgrading
+
+- Put the `v1.0.7` folder beside the old one, click **Upgrade** in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your settings
+  are kept, and llms.txt is rebuilt during the upgrade.
+
 ## [1.0.6] — 2026-12-21
 
 Tested on Zen Cart 1.5.8, 2.0.1, 2.0.2, 2.1.0, 2.1.1, 2.2.2, 2.2.3, 2.3 and 3.0.0.
@@ -137,6 +155,7 @@ First release.
   snippet.
 - One codebase for Zen Cart v1.5.8 through v3.0.0 on PHP 7.4 through 8.5.
 
+[1.0.7]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.7
 [1.0.6]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.6
 [1.0.5]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.5
 [1.0.4]: https://github.com/dbltoe/Automatic_LLMs_Txt_Generator/releases/tag/v1.0.4

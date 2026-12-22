@@ -1,6 +1,19 @@
 Automatic LLMs.txt Generator -- changelog
 ===============================
 
+v1.0.7
+------
+Released 2026-12-21.
+- Names written with HTML codes are listed as the characters they stand for.
+  A product named Widget&trade; was listed with the code showing; it's now
+  listed with the trademark sign. The same goes for category, brand and page
+  names and for the store name, and an HTML tag inside a name is dropped.
+- A product with no description is listed with its price alone (": $9.99").
+  It was listed with the price in parentheses after nothing (": ($9.99)").
+- Upgrading: put the v1.0.7 folder beside the old one, click Upgrade in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your
+  settings are kept, and llms.txt is rebuilt during the upgrade.
+
 v1.0.6
 ------
 Released 2026-12-21.

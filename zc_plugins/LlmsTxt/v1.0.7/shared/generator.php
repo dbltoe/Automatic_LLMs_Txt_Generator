@@ -37,7 +37,7 @@ define('LLMSTXT_GENERATOR_LOADED', true);
  * The version this file ships in. Kept in one place so the readme check can
  * compare it with the directory name and the manifest.
  */
-define('LLMSTXT_VERSION', 'v1.0.6');
+define('LLMSTXT_VERSION', 'v1.0.7');
 
 /**
  * Text placed at the very end of every file this plugin writes, so a file at
@@ -359,14 +359,24 @@ function llmstxt_escape($s)
 
 /**
  * Text that will sit inside [ ] as a link label or after "# " as a heading:
- * one line, Markdown-escaped.
+ * one line of plain text, Markdown-escaped.
+ *
+ * Zen Cart keeps a name exactly as the owner typed it, and many type an
+ * entity ("Widget&trade;", "Salt &amp; Pepper") or a tag ("<b>New</b> Widget")
+ * because the storefront prints names as HTML. Here the name is text, so
+ * entities become their characters and tags are dropped. Only something
+ * shaped like a tag is removed: "Bolts <5 mm" keeps its "<".
  *
  * @param mixed $s
  * @return string
  */
 function llmstxt_label($s)
 {
-    return llmstxt_escape(trim(str_replace(["\r", "\n"], ' ', (string)$s)));
+    $s = str_replace(["\r", "\n"], ' ', (string)$s);
+    $s = (string)preg_replace('~</?[a-zA-Z][^<>]*>~', '', $s);
+    $s = html_entity_decode($s, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+    $s = (string)preg_replace('~\s+~u', ' ', str_replace("\xC2\xA0", ' ', $s));
+    return llmstxt_escape(trim($s));
 }
 
 /**
@@ -1092,7 +1102,11 @@ function llmstxt_render(array $data, $full = false)
             }
             if ($extras !== []) {
                 // Escaped once, with the rest of the notes, by llmstxt_item().
-                $notes = ($notes === '' ? '' : $notes . ' ') . '(' . implode('; ', $extras) . ')';
+                // After a description the price and model are an aside, in
+                // parentheses; with no description they are the whole note.
+                $notes = ($notes === '')
+                    ? implode('; ', $extras)
+                    : $notes . ' (' . implode('; ', $extras) . ')';
             }
             $out[] = llmstxt_item($p['name'], $url, $notes);
         }
