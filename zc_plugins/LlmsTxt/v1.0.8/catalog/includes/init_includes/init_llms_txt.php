@@ -2,7 +2,7 @@
 /**
  * Automatic LLMs.txt Generator -- storefront maintenance of a published file.
  *
- * Loaded at autoload breakpoint 178 on every storefront request. All it does
+ * Loaded at autoload breakpoint 1000 on every storefront request. All it does
  * is ask the generator whether a published llms.txt is due for a rebuild,
  * which the generator answers from a timestamp in its state file on all but
  * one request in fifteen minutes. The llms_txt page looks after itself, so it

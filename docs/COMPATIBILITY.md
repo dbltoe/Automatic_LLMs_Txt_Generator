@@ -57,11 +57,12 @@ signature to conflict with.
 used. Whatever an observer misses (a delete, a status flip from a listing) is
 caught by the catalog fingerprint the storefront compares.
 
-### Autoload breakpoint 178
+### Autoload breakpoint 1000
 
-The storefront init script runs at 178: after `init_observers.php` (175) and
-before `init_header.php` (180). The database, the configuration constants and
-the language files are in place, nothing has produced output, and
+The storefront init script runs at 1000: after `init_observers.php` (175) and
+after the observers other plugins register at 999, so their additions on
+`NOTIFY_LLMSTXT_RENDER_END` are included. The database, the configuration
+constants and the language files are in place, the page has not started, and
 `$_GET['main_page']` has been sanitized by `init_sanitize.php` (150), which is
 what lets the script skip itself on the `llms_txt` page.
 
