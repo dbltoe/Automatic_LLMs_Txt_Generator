@@ -1,6 +1,19 @@
 Automatic LLMs.txt Generator -- changelog
 ===============================
 
+v1.0.9
+------
+Released 2026-12-22.
+- A rebuild started by a storefront page view now runs after other plugins
+  have attached their observers. It ran before the ones attached at
+  breakpoint 999, so the Events section from Scheduled Events Pro was left
+  out of llms.txt and llms-full.txt until the next rebuild from the admin.
+- EZ-Pages with an internal link are listed with a working address. The
+  link was given a second index.php?main_page=.
+- Upgrading: put the v1.0.9 folder beside the old one, click Upgrade in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your
+  settings are kept, and llms.txt is rebuilt during the upgrade.
+
 v1.0.8
 ------
 Released 2026-12-22.

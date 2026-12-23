@@ -3,13 +3,22 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.9] — 2026-12-22
 
 ### Fixed
 
-- A rebuild triggered by a storefront page view now runs after other plugins'
-  observers are attached. It ran before those registered at breakpoint 999, so
-  the Events section from Scheduled Events Pro was dropped from llms.txt.
+- A rebuild started by a storefront page view now runs after other plugins
+  have attached their observers. It ran before the ones attached at
+  breakpoint 999, so the Events section from Scheduled Events Pro was left
+  out of llms.txt and llms-full.txt until the next rebuild from the admin.
+- EZ-Pages with an internal link are listed with a working address. The link
+  was given a second `index.php?main_page=`.
+
+### Upgrading
+
+- Put the `v1.0.9` folder beside the old one, click **Upgrade** in
+  Admin > Modules > Plugin Manager, then remove the old folder. Your settings
+  are kept, and llms.txt is rebuilt during the upgrade.
 
 ## [1.0.8] — 2026-12-22
 
