@@ -3,6 +3,14 @@
 All notable changes to this project are recorded here. This project follows
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- A rebuild triggered by a storefront page view now runs after other plugins'
+  observers are attached. It ran before those registered at breakpoint 999, so
+  the Events section from Scheduled Events Pro was dropped from llms.txt.
+
 ## [1.0.8] — 2026-12-22
 
 ### Changed
